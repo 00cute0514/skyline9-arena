@@ -1,0 +1,165 @@
+{
+  "seed": 20260909,
+  "runs_per_tier": 2000,
+  "total_runs": 10000,
+  "tier_separation_ok": true,
+  "s_plus_share_pct": 3.48,
+  "tiers": [
+    {
+      "tier_id": "casual_visitor",
+      "display_name": "Casual Expo Visitor",
+      "runs": 2000,
+      "mean_score": 8413.1,
+      "p10_score": 6694,
+      "p50_score": 8310,
+      "p90_score": 10259,
+      "mean_reaction_ms": 435.1,
+      "mean_accuracy_pct": 65.1,
+      "grade_distribution": {
+        "S+": 0.0,
+        "S": 0.0,
+        "A": 0.0,
+        "B": 7.4,
+        "C": 92.5
+      }
+    },
+    {
+      "tier_id": "weekend_gamer",
+      "display_name": "Weekend FPS Player",
+      "runs": 2000,
+      "mean_score": 14623.7,
+      "p10_score": 11774,
+      "p50_score": 14155,
+      "p90_score": 17859,
+      "mean_reaction_ms": 340.0,
+      "mean_accuracy_pct": 77.1,
+      "grade_distribution": {
+        "S+": 0.0,
+        "S": 0.1,
+        "A": 12.0,
+        "B": 86.0,
+        "C": 1.9
+      }
+    },
+    {
+      "tier_id": "competitive_ranked",
+      "display_name": "Competitive Ranked",
+      "runs": 2000,
+      "mean_score": 22649.0,
+      "p10_score": 17623,
+      "p50_score": 21844,
+      "p90_score": 28672,
+      "mean_reaction_ms": 271.9,
+      "mean_accuracy_pct": 86.8,
+      "grade_distribution": {
+        "S+": 0.3,
+        "S": 11.6,
+        "A": 78.5,
+        "B": 9.6,
+        "C": 0.0
+      }
+    },
+    {
+      "tier_id": "semi_pro",
+      "display_name": "Collegiate / Semi-Pro",
+      "runs": 2000,
+      "mean_score": 33723.8,
+      "p10_score": 25473,
+      "p50_score": 32775,
+      "p90_score": 42990,
+      "mean_reaction_ms": 224.1,
+      "mean_accuracy_pct": 93.6,
+      "grade_distribution": {
+        "S+": 15.4,
+        "S": 63.3,
+        "A": 21.3,
+        "B": 0.0,
+        "C": 0.0
+      }
+    },
+    {
+      "tier_id": "pro_aim",
+      "display_name": "Cloud9 Pro Stage Aim",
+      "runs": 2000,
+      "mean_score": 43449.5,
+      "p10_score": 33738,
+      "p50_score": 43414,
+      "p90_score": 53096,
+      "mean_reaction_ms": 188.0,
+      "mean_accuracy_pct": 97.3,
+      "grade_distribution": {
+        "S+": 62.6,
+        "S": 36.4,
+        "A": 0.9,
+        "B": 0.0,
+        "C": 0.0
+      }
+    }
+  ],
+  "calibrated_grades": [
+    {
+      "grade": "S+",
+      "min_score": 41000,
+      "label": "PRO STAGE READY",
+      "accent_hex": "#FFB020"
+    },
+    {
+      "grade": "S",
+      "min_score": 28000,
+      "label": "ELITE REFLEX",
+      "accent_hex": "#00AEEF"
+    },
+    {
+      "grade": "A",
+      "min_score": 17500,
+      "label": "COMPETITIVE LOCK",
+      "accent_hex": "#22E58A"
+    },
+    {
+      "grade": "B",
+      "min_score": 10500,
+      "label": "ARENA CHALLENGER",
+      "accent_hex": "#7DD3FC"
+    },
+    {
+      "grade": "C",
+      "min_score": 0,
+      "label": "WARMUP COMPLETE",
+      "accent_hex": "#94A3B8"
+    }
+  ],
+  "calibrated_percentiles": [
+    {
+      "score": 0,
+      "top_percent": 99.0
+    },
+    {
+      "score": 8351,
+      "top_percent": 85.0
+    },
+    {
+      "score": 12125,
+      "top_percent": 65.0
+    },
+    {
+      "score": 15627,
+      "top_percent": 45.0
+    },
+    {
+      "score": 21659,
+      "top_percent": 25.0
+    },
+    {
+      "score": 30901,
+      "top_percent": 10.0
+    },
+    {
+      "score": 40887,
+      "top_percent": 3.5
+    },
+    {
+      "score": 48955,
+      "top_percent": 0.8
+    }
+  ]
+}

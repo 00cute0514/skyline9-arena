@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0.0",
+  "game_title": "SKYLINE9",
+  "run_duration_sec": 60.0,
+  "surge_charge_per_hit": 8.5,
+  "surge_duration_sec": 3.5,
+  "phases": [
+    {
+      "phase_id": "warmup",
+      "name": "WARMUP LOCK",
+      "tagline": "Acquire sky nodes. Build instant rhythm.",
+      "start_sec": 0.0,
+      "end_sec": 15.0,
+      "spawn_interval_ms": 860,
+      "target_lifetime_ms": 1650,
+      "target_radius_px": 40,
+      "max_concurrent": 3,
+      "decoy_chance": 0.0,
+      "track_chance": 0.0,
+      "overclock_chance": 0.0,
+      "combo_cap": 2.0
+    },
+    {
+      "phase_id": "discipline",
+      "name": "SIGNAL DISCIPLINE",
+      "tagline": "Flick cyan. Hold fire on crimson breaches.",
+      "start_sec": 15.0,
+      "end_sec": 35.0,
+      "spawn_interval_ms": 670,
+      "target_lifetime_ms": 1380,
+      "target_radius_px": 34,
+      "max_concurrent": 4,
+      "decoy_chance": 0.22,
+      "track_chance": 0.08,
+      "overclock_chance": 0.0,
+      "combo_cap": 3.0
+    },
+    {
+      "phase_id": "track",
+      "name": "TRACK & FLICK",
+      "tagline": "Lock onto moving orbs while clearing flank nodes.",
+      "start_sec": 35.0,
+      "end_sec": 50.0,
+      "spawn_interval_ms": 600,
+      "target_lifetime_ms": 1280,
+      "target_radius_px": 31,
+      "max_concurrent": 4,
+      "decoy_chance": 0.16,
+      "track_chance": 0.28,
+      "overclock_chance": 0.06,
+      "combo_cap": 3.5
+    },
+    {
+      "phase_id": "clutch",
+      "name": "OVERTIME CLUTCH",
+      "tagline": "Final 10 seconds. Chain amber cores for 4x.",
+      "start_sec": 50.0,
+      "end_sec": 60.0,
+      "spawn_interval_ms": 440,
+      "target_lifetime_ms": 1120,
+      "target_radius_px": 30,
+      "max_concurrent": 5,
+      "decoy_chance": 0.1,
+      "track_chance": 0.12,
+      "overclock_chance": 0.45,
+      "combo_cap": 4.0
+    }
+  ],
+  "scoring": {
+    "base_flick_points": 60,
+    "perfect_bonus": 40,
+    "great_bonus": 20,
+    "bullseye_bonus": 25,
+    "decoy_dodge_bonus": 75,
+    "decoy_penalty": 180,
+    "track_tick_points": 20,
+    "track_complete_bonus": 180,
+    "overclock_multiplier": 1.5,
+    "surge_multiplier": 1.4,
+    "perfect_reaction_ms": 260,
+    "great_reaction_ms": 420,
+    "bullseye_ratio": 0.38
+  },
+  "grades": [
+    {
+      "grade": "S+",
+      "min_score": 41000,
+      "label": "PRO STAGE READY",
+      "accent_hex": "#FFB020"
+    },
+    {
+      "grade": "S",
+      "min_score": 28000,
+      "label": "ELITE REFLEX",
+      "accent_hex": "#00AEEF"
+    },
+    {
+      "grade": "A",
+      "min_score": 17500,
+      "label": "COMPETITIVE LOCK",
+      "accent_hex": "#22E58A"
+    },
+    {
+      "grade": "B",
+      "min_score": 10500,
+      "label": "ARENA CHALLENGER",
+      "accent_hex": "#7DD3FC"
+    },
+    {
+      "grade": "C",
+      "min_score": 0,
+      "label": "WARMUP COMPLETE",
+      "accent_hex": "#94A3B8"
+    }
+  ],
+  "percentile_curve": [
+    {
+      "score": 0,
+      "top_percent": 99.0
+    },
+    {
+      "score": 8351,
+      "top_percent": 85.0
+    },
+    {
+      "score": 12125,
+      "top_percent": 65.0
+    },
+    {
+      "score": 15627,
+      "top_percent": 45.0
+    },
+    {
+      "score": 21659,
+      "top_percent": 25.0
+    },
+    {
+      "score": 30901,
+      "top_percent": 10.0
+    },
+    {
+      "score": 40887,
+      "top_percent": 3.5
+    },
+    {
+      "score": 48955,
+      "top_percent": 0.8
+    }
+  ],
+  "calibration_meta": {
+    "calibrated": true,
+    "seed": 20260909,
+    "runs_per_tier": 2000,
+    "total_simulated_runs": 10000
+  }
+}

@@ -1,0 +1,13 @@
+[project]
+name = "skyline9-companion"
+version = "1.0.0"
+description = "SKYLINE9 Cloud9 Reflex Arena — Python 3.12 Monte-Carlo difficulty balancer, booth leaderboard verifier, and zero-Wi-Fi local booth server."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+authors = [{ name = "Team NoA" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tools/tests"]
+python_files = ["test_*.py"]
+addopts = "-v"

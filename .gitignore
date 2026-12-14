@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Node / Web
+web/node_modules/
+*.log
+
+# JetBrains user-specific state (keep portable .idea project config!)
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/caches/
+.idea/misc.xml
+
+# OS / Temp
+.DS_Store
+Thumbs.db
+*.tmp
